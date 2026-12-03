@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Zinseszinsrechner mit monatlicher Sparrate &amp; Inflation online</title>
+    <meta
+      name="description"
+      content="Kostenloser Zinseszinsrechner &amp; ETF-Sparplan-Rechner: Berechnen Sie Ihr Kapitalwachstum mit monatlicher Sparrate, Zinsgutschrift und Berücksichtigung der Inflation."
+    />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Wie funktioniert der Zinseszinsrechner mit Inflation?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Der Zinseszinsrechner ermittelt zunächst den Nominalwert Ihres Endkapitals inklusive aller Einzahlungen und Zinserträge. Anschließend berechnet er bei eingegebener Inflationsrate die reale Kaufkraft nach der Formel: Realkapital = Nominalwert / (1 + Inflation)^Jahre. So sehen Sie sofort, wie viel Ihr angespartes Vermögen in heutiger Kaufkraft wert ist."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Wie berechnet man den Zinseszins bei einem ETF-Sparplan mit monatlicher Sparrate?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Bei monatlicher Zinsgutschrift und regelmäßiger Sparrate wird der Kontostand jeden Monat nach der Formel K = P × (1 + r/12)^n + A × ((1 + r/12)^n − 1) / (r/12) fortgeschrieben, wobei P das Startkapital, A die monatliche Sparrate, r der Jahreszinssatz und n die Anzahl der Monate ist. Beispiel: Bei 10.000 € Startkapital, 500 € monatlicher Sparrate und 8 % Rendite p.a. wächst das Kapital in 20 Jahren auf rund 343.778 € – davon sind 130.000 € eigene Einzahlungen und 213.778 € Zinsertrag."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Was ist der Unterschied zwischen monatlicher und jährlicher Zinsgutschrift?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Bei der monatlichen Zinsgutschrift werden erwirtschaftete Zinsen zwölfmal im Jahr dem Kapital zugeschlagen und verzinsen sich direkt weiter. Bei der jährlichen Zinsgutschrift erfolgt dies nur einmal am Jahresende. Durch das häufigere Wiederanlegen fällt das Endkapital bei monatlicher Zinsgutschrift bei gleichem Zinssatz etwas höher aus."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Worin liegt der Unterschied zwischen einfachen Zinsen und Zinseszins?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Bei einfachen Zinsen wird der Zinssatz immer nur auf das ursprüngliche Startkapital berechnet, sodass der jährliche Ertrag konstant bleibt. Beim Zinseszins werden die bereits gutgeschriebenen Zinsen mitverzinst („Zinsen auf Zinsen“), wodurch das Vermögen über längere Zeiträume exponentiell wächst."
+            }
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/main.tsx"></script>
+  </body>
+</html>
